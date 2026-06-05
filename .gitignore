@@ -1,0 +1,33 @@
+# Quartus build output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.rpt
+*.jdi
+*.ipinfo
+*.pin
+*.pof
+*.sof
+*.smsg
+*.summary
+*.done
+
+# Backups (catches .bak, .bak1, .bak11, .do.bak2, etc.)
+*.bak*
+*.do.bak*
+
+# ModelSim
+*.wlf
+transcript
+work/
+vsim.wlf
+
+# Pin / model dumps
+*_dump.txt
+
+# OS clutter
+Thumbs.db
+.DS_Store
